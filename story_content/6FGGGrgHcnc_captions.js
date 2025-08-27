@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%206.62.27443.0%0D%0A%0D%0A00:00:00.160%20--%3E%2000:00:01.664%0D%0ANow%20it%E2%80%99s%20your%20turn%20to%20try%20it.%0D%0A%0D%0A00:00:01.665%20--%3E%2000:00:04.148%0D%0Acreate%20a%20new%20task%20in%20Outlook.%0D%0A%0D%0A"}')
